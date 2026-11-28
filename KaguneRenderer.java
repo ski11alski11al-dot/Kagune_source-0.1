@@ -273,7 +273,7 @@ final class KaguneRenderer {
                 g.plate(lerp(c2, V(sgn * 0.85, -0.8, 0.15), slam), lerp(up2, V(sgn * 0.3, -1, 0), slam), sd2, 0.4, 0.12 + 0.05 * guard, 0.035);
             }
         }
-        if (bladeProg >= 0) blade(c, g, bladeProg, big);
+        if (bladeProg >= 0) blade(c, g, (float) bladeProg, big);
         if (armorK > 0.01) {
             g.color(1.25f, 1.25f, 1.4f, 1);
             double k = armorK;
